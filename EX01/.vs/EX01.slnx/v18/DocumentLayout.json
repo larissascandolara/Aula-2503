@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\larissa.gscandolara\\source\\repos\\EX01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7CDB60-31D4-4FD2-B8C5-F07BF075470D}|EX01\\EX01.csproj|c:\\users\\larissa.gscandolara\\source\\repos\\ex01\\ex01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7CDB60-31D4-4FD2-B8C5-F07BF075470D}|EX01\\EX01.csproj|solutionrelative:ex01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\larissa.gscandolara\\source\\repos\\EX01\\EX01\\Program.cs",
+              "RelativeDocumentMoniker": "EX01\\Program.cs",
+              "ToolTip": "C:\\Users\\larissa.gscandolara\\source\\repos\\EX01\\EX01\\Program.cs",
+              "RelativeToolTip": "EX01\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswA8AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T17:02:36.374Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

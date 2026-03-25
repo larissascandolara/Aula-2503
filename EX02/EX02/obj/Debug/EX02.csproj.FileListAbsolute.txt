@@ -1,0 +1,7 @@
+C:\Users\larissa.gscandolara\source\repos\EX02\EX02\bin\Debug\EX02.exe.config
+C:\Users\larissa.gscandolara\source\repos\EX02\EX02\bin\Debug\EX02.exe
+C:\Users\larissa.gscandolara\source\repos\EX02\EX02\bin\Debug\EX02.pdb
+C:\Users\larissa.gscandolara\source\repos\EX02\EX02\obj\Debug\EX02.csproj.AssemblyReference.cache
+C:\Users\larissa.gscandolara\source\repos\EX02\EX02\obj\Debug\EX02.csproj.CoreCompileInputs.cache
+C:\Users\larissa.gscandolara\source\repos\EX02\EX02\obj\Debug\EX02.exe
+C:\Users\larissa.gscandolara\source\repos\EX02\EX02\obj\Debug\EX02.pdb

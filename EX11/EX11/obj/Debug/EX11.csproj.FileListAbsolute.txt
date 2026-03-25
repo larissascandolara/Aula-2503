@@ -1,0 +1,7 @@
+C:\Users\larissa.gscandolara\source\repos\EX11\EX11\bin\Debug\EX11.exe.config
+C:\Users\larissa.gscandolara\source\repos\EX11\EX11\bin\Debug\EX11.exe
+C:\Users\larissa.gscandolara\source\repos\EX11\EX11\bin\Debug\EX11.pdb
+C:\Users\larissa.gscandolara\source\repos\EX11\EX11\obj\Debug\EX11.csproj.AssemblyReference.cache
+C:\Users\larissa.gscandolara\source\repos\EX11\EX11\obj\Debug\EX11.csproj.CoreCompileInputs.cache
+C:\Users\larissa.gscandolara\source\repos\EX11\EX11\obj\Debug\EX11.exe
+C:\Users\larissa.gscandolara\source\repos\EX11\EX11\obj\Debug\EX11.pdb
